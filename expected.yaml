@@ -1,0 +1,21 @@
+# Expected configuration for the lab VM (6 GB RAM, 2 CPU cores for now)
+
+# Change these values to match your lab VM configuration, or purposely
+# set them to something different to test the lab VM's ability to handle.
+
+cpu:
+  count: 1
+
+memory:
+  total_mb: 6144 # Total memory in MB. 6144 MB = 6 GB
+  tolerance_pct: 10 # Tolerance percentage for memory usage. Ex: 10% means the VM can use up to 10% more than the total memory specified.
+
+disks:
+  min_count: 1 # Minimum number of disks expected
+  min_size_gb: 20 # Minimum size of each disk in GB
+
+nics: 
+  required: [eth0]
+  # the network interface must exist
+  state: UP # the network interface must be up and running
+
