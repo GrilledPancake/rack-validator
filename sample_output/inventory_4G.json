@@ -1,0 +1,39 @@
+{
+  "hostname": "lab",
+  "collected_at": "2026-12-22T16:32:32-08:00",
+  "os": "Ubuntu 26.04.1 LTS",
+  "kernel": "7.0.0-48-generic",
+  "system": {
+    "vendor": "QEMU",
+    "product": "QEMU Virtual Machine",
+    "bios_version": "edk2-stable202408-prebuilt.qemu.org"
+  },
+  "cpu": {
+    "model": "-",
+    "count": 1
+  },
+  "memory": {
+    "total_mb": 3892
+  },
+  "disks": [
+    {
+      "name": "sda",
+      "size": "20G",
+      "type": "disk",
+      "model": "QEMU HARDDISK"
+    },
+    {
+      "name": "vda",
+      "size": "54K",
+      "type": "disk",
+      "model": null
+    }
+  ],
+  "nics": [
+    {
+      "name": "enp0s1",
+      "mac": "52:54:00:fd:41:51",
+      "state": "UP"
+    }
+  ]
+}
