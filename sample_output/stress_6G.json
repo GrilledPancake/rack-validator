@@ -1,0 +1,7 @@
+{
+  "cpu_exit": 0,
+  "memory_exit": 0,
+  "disk_exit": 0,
+  "new_kernel_errors": 0,
+  "overall": "PASS"
+}
