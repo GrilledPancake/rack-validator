@@ -59,7 +59,7 @@ python validate.py expected.yaml sample_output/inventory_now.json
 ## Roadmap
 - (COMPLETE) Phase 1: Inventory collection (Bash, jq)
 - (COMPLETE) Phase 2: Comparing against expected config and expectation (Python)
-- Phase 3: Stress test and log scanning (stress-ng, fio, dmesg)
+- (COMPLETE) Phase 3: Stress test and log scanning (stress-ng, fio, dmesg)
 - Phase 4: Rack scale checks over Redfish (DMTF mockup server)
 - Phase 5: Fault injection and pass/fail report
 =======
