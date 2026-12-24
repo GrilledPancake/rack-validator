@@ -45,7 +45,7 @@ def validate(expected, inventory):
 
     return results
 
-def main():
+
     if len(sys.argv) != 3:
         print("Usage: python validate.py expected.yaml inventory.json")
 
